@@ -14,13 +14,13 @@
   <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: none;">
     <tr style="border: none;">
       <td style="border: none; padding-right: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/hola.gif" width="48" alt="Thelol">
       </td>
       <td style="border: none; vertical-align: middle;">
         <h2 style="font-family: 'Arial Black', Arial, sans-serif; font-size: 30px; font-weight: 900; letter-spacing: 1px; color: #6C5CE7; margin: 0; font-variant: small-caps;">Sobre Mí</h2>
       </td>
       <td style="border: none; padding-left: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/hola-r.gif" width="48" alt="Thelol">
       </td>
     </tr>
   </table>
@@ -35,7 +35,7 @@
 <br>
 
 <div align="center">
-  <img src="assets/about.gif?v=3" width="350" alt="Coding GIF">
+  <img src="assets/thelol/escribe-big.gif" width="360" alt="Thelol programando">
 </div>
 
 <br>
@@ -56,13 +56,13 @@
   <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: none;">
     <tr style="border: none;">
       <td style="border: none; padding-right: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/escribe.gif" width="48" alt="Thelol">
       </td>
       <td style="border: none; vertical-align: middle;">
         <h2 style="font-family: 'Arial Black', Arial, sans-serif; font-size: 25px; font-weight: 900; letter-spacing: 1px; color: #6C5CE7; margin: 0; font-variant: small-caps;">Lenguajes y Herramientas</h2>
       </td>
       <td style="border: none; padding-left: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/escribe-r.gif" width="48" alt="Thelol">
       </td>
     </tr>
   </table>
@@ -96,13 +96,13 @@
   <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: none;">
     <tr style="border: none;">
       <td style="border: none; padding-right: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/baile.gif" width="48" alt="Thelol">
       </td>
       <td style="border: none; vertical-align: middle;">
         <h2 style="font-family: 'Arial Black', Arial, sans-serif; font-size: 25px; font-weight: 900; letter-spacing: 1px; color: #6C5CE7; margin: 0; font-variant: small-caps;">Mi Stack</h2>
       </td>
       <td style="border: none; padding-left: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/baile-r.gif" width="48" alt="Thelol">
       </td>
     </tr>
   </table>
@@ -120,13 +120,13 @@
   <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: none;">
     <tr style="border: none;">
       <td style="border: none; padding-right: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/celebra.gif" width="48" alt="Thelol">
       </td>
       <td style="border: none; vertical-align: middle;">
         <h2 style="font-family: 'Arial Black', Arial, sans-serif; font-size: 25px; font-weight: 900; letter-spacing: 1px; color: #6C5CE7; margin: 0; font-variant: small-caps;">Contribuciones</h2>
       </td>
       <td style="border: none; padding-left: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/celebra-r.gif" width="48" alt="Thelol">
       </td>
     </tr>
   </table>
@@ -144,13 +144,13 @@
   <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: none;">
     <tr style="border: none;">
       <td style="border: none; padding-right: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/idle.gif" width="48" alt="Thelol">
       </td>
       <td style="border: none; vertical-align: middle;">
         <h2 style="font-family: 'Arial Black', Arial, sans-serif; font-size: 25px; font-weight: 900; letter-spacing: 1px; color: #6C5CE7; margin: 0; font-variant: small-caps;">Contacto</h2>
       </td>
       <td style="border: none; padding-left: 12px; vertical-align: middle;">
-        <img src="assets/about.gif?v=3" width="40">
+        <img src="assets/thelol/idle-r.gif" width="48" alt="Thelol">
       </td>
     </tr>
   </table>
